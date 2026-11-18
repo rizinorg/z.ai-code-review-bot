@@ -19,7 +19,7 @@ Limits per dispatch are 12 files, 24,000 UTF-8 patch bytes, one model request, 1
 
 ## Verification
 
-Run `node --test test/*.test.mjs` with Node 24 on Linux x86-64. The real scanner test downloads the pinned public Gitleaks archive. For an offline test, set `TEST_GITLEAKS_ARCHIVE` to that archive. Only the test harness recognizes this override. The production action checks both the downloaded archive and extracted executable before each use. Linux x86-64 is required only for the scanner job.
+Fork CI uses the runner’s Node 24 action runtime for the tests. Locally, run `node --test test/*.test.mjs` with Node 24 on Linux x86-64. The real scanner test downloads the pinned public Gitleaks archive. For an offline test, set `TEST_GITLEAKS_ARCHIVE` to that archive. Only the test harness recognizes this override. The production action checks both the downloaded archive and extracted executable before each use. Linux x86-64 is required only for the scanner job.
 
 This fork keeps the upstream MIT notice in LICENSE. The external native scanner is downloaded from the Gitleaks project’s release and runs in a fresh empty directory. [Gitleaks 8.30.1](https://github.com/gitleaks/gitleaks/releases/tag/v8.30.1)
 

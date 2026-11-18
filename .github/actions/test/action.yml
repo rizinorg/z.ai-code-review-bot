@@ -1,0 +1,5 @@
+name: Run the review action tests
+description: Run the fork's tests with the same Node runtime as the review action.
+runs:
+  using: node24
+  main: run.mjs
