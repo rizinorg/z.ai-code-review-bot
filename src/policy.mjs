@@ -6,9 +6,9 @@ export function requireReview(condition, message) {
   if (!condition) throw new ReviewError(message);
 }
 
-export const MAX_FILES = 12;
-export const MAX_PATCH_BYTES = 24_000;
-export const MAX_FINDINGS = 8;
+export const MAX_FILES = 32;
+export const MAX_PATCH_BYTES = 240_000;
+export const MAX_FINDINGS = 16;
 export const shaPattern = /^[0-9a-f]{40}$/;
 export function digest(text) {
   return createHash('sha256').update(text).digest('hex');
