@@ -31,7 +31,7 @@ jobs:
     permissions:
       pull-requests: read
     steps:
-      - uses: rizinorg/z.ai-code-review-bot@3b9f894418d45a3ac9f2b8b0249d74d4c7169a21
+      - uses: rizinorg/z.ai-code-review-bot@dev
         with:
           stage: authorize
         env:
@@ -46,7 +46,7 @@ jobs:
       fingerprint: ${{ steps.screen.outputs.fingerprint }}
     steps:
       - id: screen
-        uses: rizinorg/z.ai-code-review-bot@3b9f894418d45a3ac9f2b8b0249d74d4c7169a21
+        uses: rizinorg/z.ai-code-review-bot@dev
         with:
           stage: screen
 
@@ -60,7 +60,7 @@ jobs:
       result: ${{ steps.infer.outputs.result }}
     steps:
       - id: infer
-        uses: rizinorg/z.ai-code-review-bot@3b9f894418d45a3ac9f2b8b0249d74d4c7169a21
+        uses: rizinorg/z.ai-code-review-bot@dev
         with:
           stage: infer
         env:
@@ -74,7 +74,7 @@ jobs:
     permissions:
       pull-requests: write
     steps:
-      - uses: rizinorg/z.ai-code-review-bot@3b9f894418d45a3ac9f2b8b0249d74d4c7169a21
+      - uses: rizinorg/z.ai-code-review-bot@dev
         with:
           stage: publish
         env:
